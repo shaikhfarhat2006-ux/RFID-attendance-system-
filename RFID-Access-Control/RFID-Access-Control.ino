@@ -6,7 +6,7 @@
 #define OK_LED 3
 #define BUZZER 4
 
-MFRC522 rfid(SS_PIN, RST_PIN);s
+MFRC522 rfid(SS_PIN, RST_PIN);
 
 void setup() {
   pinMode(OK_LED, OUTPUT);
